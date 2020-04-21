@@ -2,7 +2,7 @@
 As part of the search functionality the following are implemented.
 
 _Home page:_
-* Search button
+* Search button (redirects to /search @app.route)
 
 _Search Page:_
 * Search text box
