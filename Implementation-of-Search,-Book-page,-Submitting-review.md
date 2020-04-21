@@ -1,5 +1,6 @@
 ## **Search**:
-As part of the search functionality the following are implemented
+As part of the search functionality the following are implemented.
+
 _Home page:_
 * Search button
 _Search Page:_
