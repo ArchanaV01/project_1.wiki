@@ -1,9 +1,7 @@
 ## Search:
 ## Book page:
-When the user selects a book from the search results, the book page will be displayed for that particular book. The fields (details) that will be present on that page are:
-* Title of the book
-* Author
-* ISBN number
-* Year of publication
-* Reviews submitted by the users for that book
+When the user clicks on the link (book) that has been displayed on the search results page, it directs (routes) to the **/book_page** @app.route and then the book_page method executes. The tasks to be done as part of that are:
+1. Fetch the ISBN number from the link clicked (book).
+1. Search for that book details from the database by issuing a query.
+1. Display the book_page.html by rendering it with the details from above.
 ## Submitting review:
