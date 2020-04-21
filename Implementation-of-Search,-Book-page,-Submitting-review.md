@@ -3,14 +3,18 @@ As part of the search functionality the following are implemented.
 
 _Home page:_
 * Search button
+
 _Search Page:_
 * Search text box
 * Drop-down for mentioning the attribute to be searched for(optional)
 * Enter button to begin the search
+
 _Searching:_
 If an attribute is selected in the drop-down, that particular attribute is searched. Else, all the attributes are fetched based on string matching.
+
 _Search Results:_
 All the matching records are displayed in a list format with href links. On clicking the required link, user can navigate to the Book Page.
+
 ## **Book page:**
 When the user clicks on the link (book) that has been displayed on the search results page, it directs (routes) to the **/book_page** @app.route and then the book_page method executes. The tasks to be done as part of that are:
 1. Fetch the ISBN number from the link clicked (book).
