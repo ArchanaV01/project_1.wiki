@@ -24,4 +24,5 @@ When the user clicks on the link (book) that has been displayed on the search re
 When the user clicks on the submit button of the review he is redirected to the same **/book_page** @app.route with his review on the top of all the reviews list. Each review consists of:
 * Rating score.
 * Written review if any.
+
 As soon as a review is entered and submitted it is stored in a data base which consists of ISBN number of the book along with the user name of the user as the primary key. This helps us in avoiding multiple reviews from same person for one particular book.
