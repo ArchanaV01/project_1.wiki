@@ -18,3 +18,6 @@ Negative Cases:
 * If not, say to the user that no book is available with that number.
 
 ## Review Submission
+* Checking whether a person has already given review to a particular book.
+* If he had already given the review then tell him that he had already provided a review for that particular book.
+* If he is submitting the review for the first time then add his review to the data base and display the updated review page with his review at the top.
