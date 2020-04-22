@@ -21,3 +21,6 @@ When the user clicks on the link (book) that has been displayed on the search re
 1. Search for that book details from the database by issuing a query (ISBN) .
 1. Display the book_page.html by rendering it with the details from above.
 ## **Submitting review:**
+When the user clicks on the submit button of the review he is redirected to the same **/book_page** @app.route with his review on the top of all the reviews list. Each review consists of:
+* Rating score.
+* Written review if any.
