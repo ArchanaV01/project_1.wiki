@@ -21,3 +21,5 @@ Negative Cases:
 * Checking whether a person has already given review to a particular book.
 * If he had already submitted a review then tell him that he had already provided a review for that particular book.
 * If he is submitting the review for the first time then add his review to the data base and display the updated review page with his review at the top.
+* If a user does not give any rating then the rating is displayed as 0 or else on the scale of 1 to 5 a number is selected and given as rating score.
+* If a user does not give any review and click on the submit button, then he is asked to enter text in order to submit the review.
