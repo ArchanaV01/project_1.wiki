@@ -23,3 +23,5 @@ When the user clicks on the submit button of the review he is redirected to the 
 * Written review if any.
 
 As soon as a review is submitted, it is stored in a data base which consists of ISBN number of the book along with the user name of the user as the primary key. This helps us in avoiding multiple reviews from same person for one particular book.
+* If a user does not give any rating then the rating is displayed as 0 or else on the scale of 1 to 5 a number is selected and given as rating score.
+* If a user does not give any review and click on the submit button, then he is asked to enter text in order to submit the review.
