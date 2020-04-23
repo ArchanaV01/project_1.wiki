@@ -1,7 +1,7 @@
 * ## Search:
 Search functionality is provided for the user to search for the books. Below is the flow described:
-* A search button will be included in the user's home page, on clicking which user will be navigated to the search page. 
-* In the search page, User should enter the key word to search. 
+* In the user's home page, A search bar will be provided.
+* User should enter the key word to search. 
 * A drop-down will be provided to select which attribute to be searched for. 
 * If nothing is selected all the attributes would be searched and the results will be displayed.
 * User can click on the required book to navigate to the Book page.
